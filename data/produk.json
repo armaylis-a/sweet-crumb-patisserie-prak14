@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nama": "Korean Salt Bread Original",
+    "kategori": "pastry",
+    "harga": 18000,
+    "gambar": "img/salt-bread.png"
+  },
+  {
+    "id": 2,
+    "nama": "Almond Butter Croissant",
+    "kategori": "pastry",
+    "harga": 25000,
+    "gambar": "img/croissant.png"
+  },
+  {
+    "id": 3,
+    "nama": "Classic Tiramisu Box",
+    "kategori": "cake",
+    "harga": 38000,
+    "gambar": "img/tiramisu.png"
+  },
+  {
+    "id": 4,
+    "nama": "Burnt Basque Cheesecake",
+    "kategori": "cake",
+    "harga": 35000,
+    "gambar": "img/cheesecake.png"
+  },
+  {
+    "id": 5,
+    "nama": "Vanilla Choux Craquelin",
+    "kategori": "dessert",
+    "harga": 22000,
+    "gambar": "img/choux.png"
+  },
+  {
+    "id": 6,
+    "nama": "Fudgy Dark Choco Brownies",
+    "kategori": "dessert",
+    "harga": 28000,
+    "gambar": "img/brownies.png"
+  }
+]
